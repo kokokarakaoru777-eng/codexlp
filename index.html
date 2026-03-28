@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>何でも屋サービス | 365日対応</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#F59E0B',
+            'primary-dark': '#D97706',
+            accent: '#10B981',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=1600&fit=crop&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+<!-- ナビゲーション -->
+<nav class="fixed top-0 w-full bg-white/95 backdrop-blur shadow-sm z-50">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="text-2xl">🔧</span>
+      <span class="text-xl font-bold text-gray-800">何でも屋</span>
+    </div>
+    <div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+      <a href="#services" class="hover:text-primary transition">サービス</a>
+      <a href="#reason" class="hover:text-primary transition">選ばれる理由</a>
+      <a href="#flow" class="hover:text-primary transition">ご利用の流れ</a>
+      <a href="#voice" class="hover:text-primary transition">お客様の声</a>
+      <a href="tel:0901234567" class="bg-primary text-white px-4 py-2 rounded-full hover:bg-primary-dark transition">
+        📞 電話する
+      </a>
+    </div>
+    <!-- モバイルメニューボタン -->
+    <a href="tel:0901234567" class="md:hidden bg-primary text-white px-4 py-2 rounded-full text-sm font-bold">
+      📞 電話する
+    </a>
+  </div>
+</nav>
+
+<!-- ヒーロー -->
+<section class="hero-bg min-h-screen flex items-center justify-center text-white pt-16">
+  <div class="text-center px-6 max-w-3xl">
+    <p class="text-lg md:text-xl mb-4 tracking-widest text-yellow-300 font-medium">365日 年中無休で対応</p>
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+      あなたの「困った」を<br>解決します
+    </h1>
+    <p class="text-lg md:text-xl mb-8 text-gray-200">
+      引っ越し・掃除・草刈り・墓参り代行…<br>
+      暮らしのお悩み、なんでもご相談ください
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="tel:0901234567" class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full text-lg font-bold transition shadow-lg">
+        📞 今すぐ電話する
+      </a>
+      <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-white hover:text-gray-800 transition">
+        サービスを見る
+      </a>
+    </div>
+    <p class="mt-6 text-gray-300 text-sm">📞 090-1234-567（受付時間：24時間）</p>
+  </div>
+</section>
+
+<!-- サービス -->
+<section id="services" class="py-20 px-6 max-w-6xl mx-auto">
+  <div class="text-center mb-14 fade-in">
+    <p class="text-primary font-bold text-sm tracking-widest mb-2">SERVICE</p>
+    <h2 class="text-3xl md:text-4xl font-bold">サービス一覧</h2>
+    <p class="text-gray-500 mt-3">お気軽にご相談ください。小さなことでもOKです。</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition overflow-hidden fade-in">
+      <img src="https://images.unsplash.com/photo-1663625318264-695d2d04f11a?w=800&fit=crop&q=80" alt="引っ越しのダンボール" class="card-img">
+      <div class="p-5">
+        <span class="text-3xl mb-2 block">📦</span>
+        <h3 class="font-bold text-lg mb-1">引っ越し</h3>
+        <p class="text-gray-500 text-sm">荷物の運搬から片付けまで丸ごと対応。単身からファミリーまでお任せください。</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition overflow-hidden fade-in">
+      <img src="https://images.unsplash.com/photo-1647381518264-97ff1835026f?w=800&fit=crop&q=80" alt="掃除をする様子" class="card-img">
+      <div class="p-5">
+        <span class="text-3xl mb-2 block">🧹</span>
+        <h3 class="font-bold text-lg mb-1">掃除</h3>
+        <p class="text-gray-500 text-sm">お部屋・水回りを徹底清掃。エアコンやレンジフードもお任せ。</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition overflow-hidden fade-in">
+      <img src="https://images.unsplash.com/photo-1690068023694-053da714f95f?w=800&fit=crop&q=80" alt="草刈りの様子" class="card-img">
+      <div class="p-5">
+        <span class="text-3xl mb-2 block">🌿</span>
+        <h3 class="font-bold text-lg mb-1">草刈り</h3>
+        <p class="text-gray-500 text-sm">庭・空き地の雑草を処理。伸び放題の草もきれいに刈り取ります。</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition overflow-hidden fade-in">
+      <img src="https://images.unsplash.com/photo-1573706931087-c313b177cd9c?w=800&fit=crop&q=80" alt="墓地の風景" class="card-img">
+      <div class="p-5">
+        <span class="text-3xl mb-2 block">🙏</span>
+        <h3 class="font-bold text-lg mb-1">墓参り代行</h3>
+        <p class="text-gray-500 text-sm">遠方で行けない方も安心。お墓の清掃・お花のお供えを代行します。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section id="reason" class="bg-amber-50 py-20 px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-14 fade-in">
+      <p class="text-primary font-bold text-sm tracking-widest mb-2">WHY CHOOSE US</p>
+      <h2 class="text-3xl md:text-4xl font-bold">選ばれる理由</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition fade-in">
+        <span class="text-4xl block mb-3">📅</span>
+        <h3 class="font-bold text-lg mb-2">365日対応</h3>
+        <p class="text-gray-500 text-sm">年中無休でいつでも<br>お電話いただけます</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition fade-in">
+        <span class="text-4xl block mb-3">⚡</span>
+        <h3 class="font-bold text-lg mb-2">即日対応可能</h3>
+        <p class="text-gray-500 text-sm">お急ぎの案件にも<br>スピーディーに駆けつけます</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition fade-in">
+        <span class="text-4xl block mb-3">😊</span>
+        <h3 class="font-bold text-lg mb-2">親切・丁寧</h3>
+        <p class="text-gray-500 text-sm">経験豊富なスタッフが<br>笑顔で対応いたします</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition fade-in">
+        <span class="text-4xl block mb-3">👌</span>
+        <h3 class="font-bold text-lg mb-2">小さな依頼もOK</h3>
+        <p class="text-gray-500 text-sm">「こんなこと頼んでいいの？」<br>何でもお気軽にどうぞ</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ご利用の流れ -->
+<section id="flow" class="py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-14 fade-in">
+      <p class="text-primary font-bold text-sm tracking-widest mb-2">FLOW</p>
+      <h2 class="text-3xl md:text-4xl font-bold">ご利用の流れ</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="text-center fade-in">
+        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+        <h3 class="font-bold mb-2">📞 お電話でご相談</h3>
+        <p class="text-gray-500 text-sm">まずはお気軽にお電話ください。ご要望をお聞きします。</p>
+      </div>
+      <div class="text-center fade-in">
+        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+        <h3 class="font-bold mb-2">📝 お見積り（無料）</h3>
+        <p class="text-gray-500 text-sm">作業内容を確認し、無料でお見積りいたします。</p>
+      </div>
+      <div class="text-center fade-in">
+        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+        <h3 class="font-bold mb-2">🔧 作業開始</h3>
+        <p class="text-gray-500 text-sm">プロのスタッフが丁寧に作業を行います。</p>
+      </div>
+      <div class="text-center fade-in">
+        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+        <h3 class="font-bold mb-2">✅ 完了・お支払い</h3>
+        <p class="text-gray-500 text-sm">仕上がりをご確認いただき、お支払いとなります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- お客様の声 -->
+<section id="voice" class="bg-gray-100 py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14 fade-in">
+      <p class="text-primary font-bold text-sm tracking-widest mb-2">VOICE</p>
+      <h2 class="text-3xl md:text-4xl font-bold">お客様の声</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition fade-in">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-xl">👩</div>
+          <div>
+            <p class="font-bold text-sm">T.S さん</p>
+            <p class="text-yellow-400 text-sm">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-gray-600">「急な引っ越しにも対応してくれて本当に助かりました！スタッフの方も優しくて安心できました。」</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition fade-in">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-xl">👨</div>
+          <div>
+            <p class="font-bold text-sm">M.K さん</p>
+            <p class="text-yellow-400 text-sm">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-gray-600">「庭がスッキリ！想像以上にきれいにしてもらえました。またお願いしたいです。」</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition fade-in">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-xl">👵</div>
+          <div>
+            <p class="font-bold text-sm">Y.H さん</p>
+            <p class="text-yellow-400 text-sm">★★★★★</p>
+          </div>
+        </div>
+        <p class="text-gray-600">「遠方のお墓参りを代行してもらいました。写真付きの報告で安心できました。親切で丁寧な対応に感謝です。」</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 px-6 text-center bg-gradient-to-r from-amber-400 to-yellow-400">
+  <div class="max-w-2xl mx-auto fade-in">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">まずはお気軽にご相談ください！</h2>
+    <p class="text-lg mb-8 text-amber-900">お見積り無料・365日いつでも対応いたします</p>
+    <a href="tel:0901234567" class="inline-block bg-gray-900 hover:bg-gray-700 text-white px-10 py-5 rounded-full text-xl font-bold transition shadow-lg">
+      📞 090-1234-567
+    </a>
+    <p class="mt-4 text-amber-800 text-sm">お電話一本でスタッフが駆けつけます</p>
+  </div>
+</section>
+
+<!-- フッター -->
+<footer class="bg-gray-900 text-gray-400 py-10">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <div class="flex items-center justify-center gap-2 mb-4">
+      <span class="text-2xl">🔧</span>
+      <span class="text-xl font-bold text-white">何でも屋</span>
+    </div>
+    <p class="text-sm mb-2">〒000-0000 東京都○○区○○ 1-2-3</p>
+    <p class="text-sm mb-4">TEL: 090-1234-567</p>
+    <p class="text-xs text-gray-500">&copy; 2026 何でも屋 All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- スクロールアニメーション -->
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
